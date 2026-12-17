@@ -1,0 +1,19 @@
+Tool,HTTP Status,Result,Details
+FASTA Validation,200,PASS,Successful response
+DNA/RNA Analysis,400,FAIL,"{""detail"":""Empty sequence""}"
+Translation,200,PASS,Successful response
+Codon Usage,200,PASS,Successful response
+ORF Detection,200,PASS,Successful response
+Protein Analysis,200,PASS,Successful response
+Motif Search,200,PASS,Successful response
+Multiple Motif Search,500,FAIL,"{""detail"":""Analysis failed: search_multiple_motifs() takes 2 positional arguments but 3 were given""}"
+Restriction Analysis,200,PASS,Successful response
+Pairwise Alignment,200,PASS,Successful response
+Genomic Analysis,200,PASS,Successful response
+SNP/Indel Detection,200,PASS,Successful response
+Primer Analysis,200,PASS,Successful response
+Primer Pair Analysis,200,PASS,Successful response
+Multiple Sequence Alignment,422,FAIL,"{""detail"":[{""type"":""dict_type"",""loc"":[""body"",""sequences""],""msg"":""Input should be a valid dictionary"",""input"":[""ATGCGTAC"",""ATGCGTTC"",""ATGCGTAA""]}]}"
+Phylogenetic Analysis,422,FAIL,"{""detail"":[{""type"":""dict_type"",""loc"":[""body"",""aligned_sequences""],""msg"":""Input should be a valid dictionary"",""input"":[""ATGCGTAC"",""ATGCGTTC"",""ATGCGTAA""]}]}"
+Batch FASTA Analysis,200,PASS,Successful response
+Multiple Batch Analysis,422,FAIL,"{""detail"":[{""type"":""dict_type"",""loc"":[""body"",""fasta_files""],""msg"":""Input should be a valid dictionary"",""input"":["">Seq1\nATGCGTAC"","">Seq2\nATGCGTTC""]}]}"

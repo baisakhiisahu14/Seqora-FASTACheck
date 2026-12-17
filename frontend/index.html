@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="FASTAcheck is a modern bioinformatics platform for DNA, RNA and protein sequence analysis.">
+
+    <title>FASTAcheck — Biology. Decoded.</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav class="navbar">
+
+    <a href="#home" class="brand">
+        <span class="brand-mark">F</span>
+        FASTAcheck
+    </a>
+
+    <div class="nav-links" id="navLinks">
+        <a href="#technology">Technology</a>
+        <a href="#tools">Analysis Tools</a>
+        <a href="#workspace">Workspace</a>
+    </div>
+
+    <a href="#workspace" class="nav-cta">
+        Launch App <span>↗</span>
+    </a>
+
+    <button class="mobile-menu" id="mobileMenu" aria-label="Toggle navigation">
+        ☰
+    </button>
+
+</nav>
+
+
+<!-- HERO SECTION -->
+
+<main id="home">
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <span class="eyebrow">
+            A MODERN BIOINFORMATICS PLATFORM
+        </span>
+
+        <h1>
+            Biology.<br>
+            <span>Decoded.</span>
+        </h1>
+
+        <p class="hero-description">
+            Every sequence tells a story.
+            Discover the patterns, structures and insights
+            hidden within your biological data.
+        </p>
+
+        <div class="hero-actions">
+            <a href="#workspace" class="button-primary">
+                Explore FASTAcheck <span>→</span>
+            </a>
+
+            <a href="#tools" class="button-secondary">
+                Discover the tools
+            </a>
+        </div>
+
+        <div class="hero-caption">
+            <span class="caption-dot"></span>
+            DNA · RNA · PROTEIN · GENOMICS
+        </div>
+
+    </div>
+
+    <div class="hero-visual">
+        <img
+            src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1400&q=85"
+            alt="Scientific laboratory visualization"
+            class="hero-image"
+        >
+        <div class="visual-overlay"></div>
+
+        <div class="visual-label">
+            <span>01 / SEQUENCE EXPLORATION</span>
+            <span>FASTAcheck</span>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- INTRODUCTION -->
+
+<section class="intro-section" id="technology">
+
+    <div class="intro-label">
+        <span>01</span>
+        THE PLATFORM
+    </div>
+
+    <h2>
+        Powerful science.<br>
+        <span>Beautifully simplified.</span>
+    </h2>
+
+    <p>
+        From nucleotide composition to evolutionary relationships,
+        FASTAcheck brings essential bioinformatics workflows
+        together in one integrated environment.
+    </p>
+
+</section>
+
+
+<!-- DARK FEATURE SECTION -->
+
+<section class="feature-section">
+
+    <div class="feature-content">
+
+        <span class="eyebrow light-eyebrow">
+            SEQUENCE INTELLIGENCE
+        </span>
+
+        <h2>
+            Look closer.<br>
+            Discover more.
+        </h2>
+
+        <p>
+            Analyze DNA, RNA and protein sequences.
+            Identify patterns, compare variations and
+            explore biological characteristics.
+        </p>
+
+        <a href="#tools" class="light-link">
+            Explore the technology →
+        </a>
+
+    </div>
+
+    <div class="feature-visual">
+        <div class="sequence-orbit">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="orbit orbit-three"></div>
+
+            <div class="orbit-center">
+                <span>DNA</span>
+                <small>ATGC</small>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- ANALYSIS TOOLS -->
+
+<section class="tools-section" id="tools">
+
+    <div class="section-heading">
+
+        <div>
+            <span class="eyebrow">02 / EXPLORE</span>
+            <h2>Science at your fingertips.</h2>
+        </div>
+
+        <p>
+            An integrated collection of tools
+            for your sequence analysis workflows.
+        </p>
+
+    </div>
+
+
+    <div class="tools-grid">
+
+        <article class="tool-card tool-large">
+            <div class="tool-copy">
+                <span class="tool-number">01</span>
+                <h3>DNA & RNA</h3>
+                <p>
+                    Explore nucleotide composition,
+                    GC content, transcription and sequence properties.
+                </p>
+                <a href="#workspace">Explore tool →</a>
+            </div>
+
+            <div class="tool-art dna-art">
+                <span>ATGC</span>
+                <div class="dna-line"></div>
+            </div>
+        </article>
+
+
+        <article class="tool-card">
+            <span class="tool-number">02</span>
+            <h3>Protein Analysis</h3>
+            <p>
+                Molecular weight, isoelectric point,
+                amino acid composition and GRAVY.
+            </p>
+            <a href="#workspace">Explore tool →</a>
+            <div class="protein-art">P</div>
+        </article>
+
+
+        <article class="tool-card">
+            <span class="tool-number">03</span>
+            <h3>Translation & ORF</h3>
+            <p>
+                Genetic code translation,
+                codon usage and open reading frames.
+            </p>
+            <a href="#workspace">Explore tool →</a>
+            <div class="translation-art">ATG → MET</div>
+        </article>
+
+
+        <article class="tool-card">
+            <span class="tool-number">04</span>
+            <h3>Sequence Alignment</h3>
+            <p>
+                Compare sequences and identify
+                conserved biological regions.
+            </p>
+            <a href="#workspace">Explore tool →</a>
+            <div class="alignment-art">
+                A T G C T A<br>
+                A T G - T A<br>
+                A T G C T A
+            </div>
+        </article>
+
+
+        <article class="tool-card">
+            <span class="tool-number">05</span>
+            <h3>Genomic Analysis</h3>
+            <p>
+                Identify SNPs, insertions, deletions,
+                k-mers and tandem repeats.
+            </p>
+            <a href="#workspace">Explore tool →</a>
+            <div class="genomic-art">A → G</div>
+        </article>
+
+
+        <article class="tool-card">
+            <span class="tool-number">06</span>
+            <h3>Primer Analysis</h3>
+            <p>
+                Evaluate primer length, GC content,
+                melting temperature and compatibility.
+            </p>
+            <a href="#workspace">Explore tool →</a>
+            <div class="primer-art">5′ — 3′</div>
+        </article>
+
+
+        <article class="tool-card">
+            <span class="tool-number">07</span>
+            <h3>Phylogenetics</h3>
+            <p>
+                Explore evolutionary distances
+                and construct phylogenetic trees.
+            </p>
+            <a href="#workspace">Explore tool →</a>
+            <div class="phylo-art">⑂</div>
+        </article>
+
+
+        <article class="tool-card">
+            <span class="tool-number">08</span>
+            <h3>Batch Analysis</h3>
+            <p>
+                Process multiple FASTA records
+                and calculate sequence statistics.
+            </p>
+            <a href="#workspace">Explore tool →</a>
+            <div class="batch-art">01 · 02 · 03</div>
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- WORKSPACE -->
+
+<section class="workspace-section" id="workspace">
+
+    <div class="workspace-heading">
+
+        <span class="eyebrow">03 / YOUR WORKSPACE</span>
+
+        <h2>
+            Your research<br>
+            starts here.
+        </h2>
+
+        <p>
+            Upload or paste your biological sequences
+            and begin exploring.
+        </p>
+
+    </div>
+
+
+    <div class="workspace-card">
+
+        <div class="workspace-topbar">
+            <div class="window-controls">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <span>FASTAcheck / Sequence Analysis</span>
+
+            <span class="workspace-version">v1.0</span>
+        </div>
+
+
+        <div class="workspace-body">
+
+            <div class="workspace-form">
+
+                <div class="form-heading">
+                    <h3>Sequence Explorer</h3>
+                    <p>Configure your analysis parameters.</p>
+                </div>
+
+
+                <div class="form-row">
+
+                    <div class="form-field">
+                        <label for="sequenceType">Sequence Type</label>
+
+                        <select id="sequenceType">
+                            <option value="DNA">DNA</option>
+                            <option value="RNA">RNA</option>
+                            <option value="PROTEIN">Protein</option>
+                        </select>
+                    </div>
+
+
+                    <div class="form-field">
+                        <label for="analysisType">Analysis</label>
+
+                        <select id="analysisType">
+                            <option value="validate">FASTA Validation</option>
+                            <option value="dna">DNA / RNA Analysis</option>
+                            <option value="protein">Protein Analysis</option>
+                        </select>
+                    </div>
+
+                </div>
+
+
+                <div class="form-field sequence-field">
+                    <label for="sequenceInput">Your Sequence</label>
+
+                    <textarea
+                        id="sequenceInput"
+                        spellcheck="false"
+                        placeholder=">Sequence_1&#10;ATGCGTACGTAGCTAGCTAG..."
+                    ></textarea>
+
+                    <div class="sequence-footer">
+                        <span>FASTA or raw sequence format</span>
+                        <span id="sequenceCount">0 characters</span>
+                    </div>
+                </div>
+
+
+                <div class="workspace-actions">
+                    <button id="clearButton" class="button-secondary">
+                        Clear
+                    </button>
+
+                    <button id="analyzeButton" class="button-primary">
+                        Run Analysis →
+                    </button>
+                </div>
+
+            </div>
+
+
+            <div id="results" class="workspace-results">
+
+                <div id="resultsContainer" class="results-placeholder">
+
+                    <div class="result-symbol">⌘</div>
+
+                    <h3>Insights start here.</h3>
+
+                    <p>
+                        Your sequence analysis results
+                        will appear in this workspace.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="footer-top">
+
+        <a href="#home" class="brand footer-brand">
+            <span class="brand-mark">F</span>
+            FASTAcheck
+        </a>
+
+        <p>
+            Making biological sequence analysis
+            more accessible.
+        </p>
+
+    </div>
+
+    <div class="footer-bottom">
+        <span>Copyright © 2026 FASTAcheck.</span>
+        <span>Built for scientific exploration.</span>
+    </div>
+
+</footer>
+
+</main>
+
+
+<script src="js/app.js"></script>
+
+</body>
+</html>

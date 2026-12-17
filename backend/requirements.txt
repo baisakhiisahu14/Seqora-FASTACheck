@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+biopython
+pandas
+numpy
+python-multipart
+pydantic
+plotly
+matplotlib
+seaborn
+pytest
+httpx
