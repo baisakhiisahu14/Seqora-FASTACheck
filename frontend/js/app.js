@@ -1,4 +1,4 @@
-const API_BASE_URL = "https://ken-where-later-lid.trycloudflare.com";
+const API_BASE_URL = "https://seqora-backend.onrender.com";
 
 const TOOLS = {
     validate: {
